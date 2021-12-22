@@ -1,3 +1,3 @@
 Welcome to the FreeEDR wiki!
 
-Pls click: https://endpointdefense.notion.site/Wiki-64f1ab38c1e8447e89e853766781242f
+We are porting [wiki from previous project repo](https://github.com/jymcheong/OpenEDR/wiki) to [Notion](https://endpointdefense.notion.site/Wiki-64f1ab38c1e8447e89e853766781242f)...
